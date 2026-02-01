@@ -6,6 +6,7 @@ A modern, interactive React application showcasing beautiful travel destinations
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0.0-blue.svg)
 ![Vite](https://img.shields.io/badge/Vite-7.3.1-purple.svg)
 ![CSS3](https://img.shields.io/badge/CSS3-100%25-orange.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ## ✨ Features
 
@@ -154,7 +155,12 @@ Contributions are welcome! Please follow these steps:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
+
+- 📄 [View LICENSE file](LICENSE)
+- 🔗 [MIT License Details](https://opensource.org/licenses/MIT)
+
+**Copyright (c) 2026 HamedSadim1**
 
 ## 🙏 Acknowledgments
 
