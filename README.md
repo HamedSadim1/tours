@@ -166,8 +166,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Author**: Hamed Sadim
 - **Email**: Hamid.Sadim@outlook.com
-- **GitHub**: [your-username](https://github.com/HamedSadim1)
-- **LinkedIn**: [Your LinkedIn](https://linkedin.com/in/your-profile)
+- **GitHub**: [HamedSadim1](https://github.com/HamedSadim1)
+- **LinkedIn**: [LinkedIn Profile](https://www.linkedin.com/in/hamed-sadim-79a69a231/)
 
 ---
 
